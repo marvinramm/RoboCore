@@ -1,5 +1,4 @@
-#ifndef PINS_H
-#define PINS_H
+#pragma once
 
 ///////////ADC Multiplexer (CD74HC4067S)////////////
 
@@ -98,5 +97,5 @@
 #define LEFT 1
 #define RIGHT 2
 
-#endif
+
 
