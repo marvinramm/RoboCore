@@ -139,9 +139,19 @@ The software in these branches belongs to the respective teams and keeps its own
 
 ## License
 
-© 2023–2025 Marvin Ramm. Open source with attribution:
+RoboCore is **open source**:
 
-- Code (`firmware/`): [MIT](LICENSE)
-- Hardware and documentation: [CC BY 4.0](hardware/LICENSE)
+| Part | License |
+|---|---|
+| Code (`firmware/`) | [MIT](LICENSE) |
+| Hardware and documentation | [CC BY 4.0](hardware/LICENSE) |
 
-Commercial use is allowed. Credit "RoboCore by Marvin Ramm" with a link to this repository. Details are in [LICENSING.md](LICENSING.md).
+| | |
+|---|---|
+| ✅ Private use | free |
+| ✅ Building, modifying and sharing it | free, with **attribution**: credit "RoboCore by Marvin Ramm" with a link to this repository |
+| ✅ **Commercial use** (selling boards, kits or products based on it) | **allowed**, with the same attribution |
+
+Details are in [LICENSING.md](LICENSING.md).
+
+Copyright © 2023–2025 Marvin Ramm
