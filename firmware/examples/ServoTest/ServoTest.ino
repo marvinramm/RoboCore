@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: MIT
-// Copyright (c) 2023-2025 Marvin Ramm - https://github.com/codemarv42/RoboCore
+// Copyright (c) 2023-2025 Marvin Ramm - https://github.com/marvinramm/RoboCore
 
 //Include: https://github.com/adafruit/Adafruit_BusIO/tree/master
 //Include: https://github.com/adafruit/Adafruit-PWM-Servo-Driver-Library

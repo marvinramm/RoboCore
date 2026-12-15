@@ -1,6 +1,6 @@
 # Licensing
 
-**© 2023–2025 Marvin Ramm** – https://github.com/codemarv42/RoboCore
+**© 2023–2025 Marvin Ramm** – https://github.com/marvinramm/RoboCore
 
 RoboCore is open source. You may use, modify, build, share and sell it, including commercially, **as long as you credit the author**.
 
@@ -17,7 +17,7 @@ Both licenses require attribution:
 - **CC BY 4.0:** credit the author wherever you use or share the hardware or the documentation, e.g. in your README,
   on the PCB silkscreen, or in your documentation or publication. Please use this text:
 
-  > Based on "RoboCore" by Marvin Ramm – https://github.com/codemarv42/RoboCore – licensed under CC BY 4.0.
+  > Based on "RoboCore" by Marvin Ramm – https://github.com/marvinramm/RoboCore – licensed under CC BY 4.0.
 
   Also state whether you made changes.
 

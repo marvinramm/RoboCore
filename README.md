@@ -109,9 +109,9 @@ Student teams built their RoboCup robots on RoboCore. Each team keeps its compet
 
 | Branch | Team / contributors | Content |
 |---|---|---|
-| [`Arche-Rescue`](https://github.com/codemarv42/RoboCore/tree/Arche-Rescue) | Team Arche Rescue | Competition code for Arche-RoboCore V1 and a Godot-based simulator of the RoboCup rescue room (2023–2024) |
-| [`ImmernochKeinName`](https://github.com/codemarv42/RoboCore/tree/ImmernochKeinName) | Team ImmernochKeinName | Line-follower software and OKTAGON chassis for Arche-RoboCore V1 (2023–2024) |
-| [`ImmernochKeinName-Rework`](https://github.com/codemarv42/RoboCore/tree/ImmernochKeinName-Rework) | Team ImmernochKeinName | Reworked code base with obstacle handling and a new line module (2024) |
+| [`Arche-Rescue`](https://github.com/marvinramm/RoboCore/tree/Arche-Rescue) | Team Arche Rescue | Competition code for Arche-RoboCore V1 and a Godot-based simulator of the RoboCup rescue room (2023–2024) |
+| [`ImmernochKeinName`](https://github.com/marvinramm/RoboCore/tree/ImmernochKeinName) | Team ImmernochKeinName | Line-follower software and OKTAGON chassis for Arche-RoboCore V1 (2023–2024) |
+| [`ImmernochKeinName-Rework`](https://github.com/marvinramm/RoboCore/tree/ImmernochKeinName-Rework) | Team ImmernochKeinName | Reworked code base with obstacle handling and a new line module (2024) |
 
 The software in these branches belongs to the respective teams and keeps its own license (GPL-3.0).
 
